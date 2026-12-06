@@ -29,7 +29,7 @@ exports.handler = async (event) => {
     const chatId = process.env.TELEGRAM_CHAT_ID;
 
     if (!token || !chatId) {
-      throw new Error("Telegram not configured");
+      throw new Error("Telegram environment variables are missing");
     }
 
     const time = new Date().toLocaleString("en-GB", {
@@ -58,7 +58,8 @@ exports.handler = async (event) => {
     const result = await response.json();
 
     if (!response.ok || !result.ok) {
-      throw new Error("Telegram notification failed");
+      console.error("Telegram error:", result);
+      throw new Error(result.description || "Telegram notification failed");
     }
 
     return {
@@ -68,10 +69,12 @@ exports.handler = async (event) => {
     };
 
   } catch (error) {
+    console.error("Visit function error:", error.message);
+
     return {
       statusCode: 500,
       headers,
-      body: JSON.stringify({ error: "Notification failed" })
+      body: JSON.stringify({ error: error.message })
     };
   }
 };
