@@ -42,3 +42,4 @@ Edit `index.html` to change the title, descriptions, sections, quote, and emoji 
 
 ## Important
 Do not put the Telegram bot token in `index.html` or any public file. Keep it only in Netlify environment variables. This starter is a simple personal guestbook, not an analytics or identity-tracking system.
+Updated to redeploy My Little World.
