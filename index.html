@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5eee4">
+<title>My Little World ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5eee4;--paper:#fffaf3;--ink:#55463d;--muted:#9a8879;--rose:#c69a91;--line:#e7dacc;--brown:#806b5b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1040px,92%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 0;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.brand{font-family:'Playfair Display',serif;font-size:19px;letter-spacing:0;text-transform:none;color:var(--ink)}
+nav .links{display:flex;gap:22px}
+.hero{padding:75px 0 64px;text-align:center;position:relative}
+.eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--rose)}
+h1{font:500 clamp(48px,9vw,90px)/1.02 'Playfair Display',serif;margin:18px 0 15px;letter-spacing:-.04em}
+h1 em{color:var(--rose);font-weight:500}
+.subtitle{max-width:470px;margin:0 auto;color:var(--muted);font:italic 17px/1.7 'Playfair Display',serif}
+.ornament{color:var(--rose);font-size:22px;margin-top:27px}
+.hero-note{position:absolute;right:5%;top:52px;font:italic 13px 'Playfair Display',serif;color:var(--muted);transform:rotate(8deg)}
+.section{padding:48px 0}.section-head{text-align:center;margin-bottom:28px}
+.section-head h2{font:500 35px 'Playfair Display',serif;margin:8px 0}
+.section-head p{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.tile{background:var(--paper);padding:12px;border:1px solid var(--line);box-shadow:0 8px 22px #6b57450b;transform:rotate(var(--r,0deg));transition:.25s}
+.tile:hover{transform:translateY(-5px) rotate(0)}
+.tile-art{height:170px;display:grid;place-items:center;background:linear-gradient(145deg,#eee0d3,#e7d6c7);font-size:49px}
+.tile:nth-child(2) .tile-art{background:linear-gradient(145deg,#e9e2d7,#d8c8b7)}
+.tile:nth-child(3) .tile-art{background:linear-gradient(145deg,#ead8d1,#d9bdb3)}
+.tile:nth-child(4) .tile-art{background:linear-gradient(145deg,#e7dfd1,#cfc0aa)}
+.tile:nth-child(5) .tile-art{background:linear-gradient(145deg,#eee5d9,#d8c9b8)}
+.tile:nth-child(6) .tile-art{background:linear-gradient(145deg,#eadbd4,#d8c0b5)}
+.tile h3{font:500 20px 'Playfair Display',serif;margin:13px 3px 4px}
+.tile p{font-size:11px;color:var(--muted);margin:0 3px 5px}
+.quote{margin:34px auto 0;max-width:690px;text-align:center;padding:35px 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:italic 25px/1.5 'Playfair Display',serif;color:var(--brown)}
+.guest{background:var(--paper);border:1px solid var(--line);padding:35px;max-width:600px;margin:0 auto;text-align:center;box-shadow:0 12px 35px #6b57450b}
+.guest h2{font:500 34px 'Playfair Display',serif;margin:0 0 9px}
+.guest p{font-size:13px;color:var(--muted);line-height:1.7}
+form{display:flex;gap:9px;margin-top:22px}
+input{min-width:0;flex:1;background:#fff;border:1px solid var(--line);padding:14px 15px;font:14px 'DM Sans',sans-serif;color:var(--ink);outline:none}
+input:focus{border-color:var(--rose)}button{border:0;background:var(--ink);color:#fffaf3;padding:0 20px;font:12px 'DM Sans',sans-serif;letter-spacing:.06em;cursor:pointer}
+button:hover{background:var(--brown)}button:disabled{opacity:.55;cursor:wait}
+#status{min-height:22px;margin-top:14px;font-size:12px}
+footer{text-align:center;padding:42px 0 32px;color:var(--muted);font:italic 14px 'Playfair Display',serif}
+.small{font:10px 'DM Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:10px}
+@media(max-width:650px){nav .links{gap:12px;font-size:10px}.hero{padding:60px 0 50px}.hero-note{display:none}.grid{grid-template-columns:repeat(2,1fr);gap:11px}.tile-art{height:130px}.guest{padding:27px 18px}form{flex-direction:column}button{padding:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#">my little world ♡</a><div class="links"><a href="#little-things">little things</a><a href="#guestbook">leave a note</a></div></nav>
+<header class="hero">
+<div class="hero-note">a soft place to land ✧</div>
+<div class="eyebrow">a tiny corner of the internet</div>
+<h1>My <em>Little</em><br>World</h1>
+<p class="subtitle">A little universe made of memories, music, daydreams and all the things that feel like me.</p>
+<div class="ornament">✿ &nbsp; ♡ &nbsp; ✿</div>
+</header>
+<section class="section" id="little-things">
+<div class="section-head"><div class="eyebrow">a few pieces of me</div><h2>Little things I love</h2><p>Take a little look around.</p></div>
+<div class="grid">
+<article class="tile" style="--r:-1deg"><div class="tile-art">🌷</div><h3>My kind of beauty</h3><p>Flowers, soft mornings & pretty details.</p></article>
+<article class="tile" style="--r:1deg"><div class="tile-art">🎧</div><h3>On repeat</h3><p>Songs that feel like a whole memory.</p></article>
+<article class="tile" style="--r:-.5deg"><div class="tile-art">📖</div><h3>Little thoughts</h3><p>Words I want to keep close.</p></article>
+<article class="tile" style="--r:1deg"><div class="tile-art">🍒</div><h3>Sweet moments</h3><p>The tiny things that make life lovely.</p></article>
+<article class="tile" style="--r:-1deg"><div class="tile-art">🕯️</div><h3>My comfort</h3><p>Quiet evenings and familiar feelings.</p></article>
+<article class="tile" style="--r:.5deg"><div class="tile-art">🦢</div><h3>Dreaming big</h3><p>Growing gently, becoming more me.</p></article>
+</div>
+<div class="quote">“Collecting moments, not perfection.”</div>
+</section>
+<section class="section" id="guestbook">
+<div class="guest">
+<div class="eyebrow">before you go</div>
+<h2>Leave a little trace ♡</h2>
+<p>If you'd like, leave your Instagram username so I know you stopped by. It's optional to share a message with me later — this little page is just a hello.</p>
+<form id="visit-form">
+<input id="username" name="username" placeholder="@yourusername" maxlength="30" autocomplete="off" aria-label="Instagram username" required>
+<button id="send" type="submit">SAY HELLO ↗</button>
+</form>
+<div id="status" role="status" aria-live="polite"></div>
+<div class="small">a little hello from you, a little smile for me</div>
+</div>
+</section>
+<footer>made of little things & lots of love <span>♡</span></footer>
+</div>
+<script>
+const form=document.getElementById('visit-form'), statusEl=document.getElementById('status'), btn=document.getElementById('send');
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const username=document.getElementById('username').value.trim().replace(/^@/,'');
+ if(!/^[A-Za-z0-9._]{1,30}$/.test(username)){statusEl.textContent='Please enter a valid Instagram username.';return;}
+ btn.disabled=true;btn.textContent='SENDING…';statusEl.textContent='';
+ try{
+  const res=await fetch('/.netlify/functions/visit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username})});
+  const data=await res.json();
+  if(!res.ok) throw new Error(data.error||'Something went wrong.');
+  statusEl.textContent='Thank you for stopping by ♡';
+  form.reset();
+ }catch(err){statusEl.textContent='Sorry, your hello could not be sent. Please try again later.';}
+ finally{btn.disabled=false;btn.textContent='SAY HELLO ↗';}
+});
+</script>
+</body></html>
